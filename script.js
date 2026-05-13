@@ -358,7 +358,7 @@
   });
 
   document.querySelector('.btn-login')?.addEventListener('click', function () {
-    showToast(tx('toast.login'));
+    window.location.href = 'https://bluepatitas.netlify.app/';
   });
 
   document.querySelector('.btn-cta')?.addEventListener('click', function () {
