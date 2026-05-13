@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BluePatitas - Tecnología IoT para el Bienestar Animal</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="layout-inner nav-inner">
+    <div class="nav-logo">BluePatitas</div>
+    <ul class="nav-links">
+      <li class="active"><a href="#home" data-i18n="nav.home">Inicio</a></li>
+      <li><a href="#producto" data-i18n="nav.product">Producto</a></li>
+      <li><a href="#beneficios" data-i18n="nav.benefits">Beneficios</a></li>
+      <li><a href="#planes" data-i18n="nav.plans">Planes</a></li>
+      <li><a href="#faq" data-i18n="nav.faq">FAQ</a></li>
+      <li><a href="#contacto" data-i18n="nav.contact">Contacto</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button type="button" class="btn-lang" id="language-toggle" aria-label="Cambiar idioma a inglés" data-i18n-aria-label="lang.toggleAria">
+        <span class="lang-current">ES</span>
+        <span class="lang-separator">/</span>
+        <span class="lang-target">EN</span>
+      </button>
+      <button type="button" class="btn-login" data-i18n="nav.login">Login</button>
+      <button type="button" class="btn-cta btn-shine" data-i18n="nav.cta">Comenzar</button>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="layout-inner hero-inner">
+  <div>
+    <div class="hero-badge">
+      <div class="badge-dot">🐾</div>
+      <span data-i18n="hero.badge">STARTUP NETPAW</span>
+    </div>
+    <h1 data-i18n-html="hero.title">Tecnología IoT para<br>el Bienestar Animal</h1>
+    <p data-i18n="hero.desc">Monitoreo remoto y automatización para refugios más seguros y eficientes. Reduzca la carga operativa y mejore la respuesta ante emergencias con telemetría en tiempo real.</p>
+  </div>
+  <div class="hero-right">
+    <div class="dog-card">
+      <div class="dog-photo">
+        <img class="dog-img" src="assets/Perro%20con%20collar%20IoT.png" alt="Perro con collar IoT BluePatitas" data-i18n-alt="hero.imgAlt" width="800" height="520" loading="eager" decoding="async">
+        <div class="gps-pill">
+          <div class="gps-dot"></div>
+          <div>
+            <div data-i18n="hero.gpsStatus">Estado GPS</div>
+            <div class="gps-text" data-i18n="hero.tracking">Rastreo: Activo</div>
+          </div>
+        </div>
+      </div>
+      <div class="dog-footer">
+        <div class="climate-row">
+          <div class="climate-icon-box">🌡️</div>
+          <div>
+            <div class="climate-lbl" data-i18n="hero.climateTitle">Control climático</div>
+            <div class="climate-sub" data-i18n-html="hero.climateSub">Temp: 22°C &nbsp;|&nbsp; Hum: 48%</div>
+          </div>
+        </div>
+        <div class="stable-chip" data-i18n="hero.stable">Estable</div>
+      </div>
+    </div>
+  </div>
+  </div>
+</section>
+
+<!-- SECCIÓN 3 – SOBRE EL PRODUCTO -->
+<section class="product-section" id="producto">
+  <div class="layout-inner">
+  <h2 class="sec-title" data-i18n="product.title">Sobre el Producto</h2>
+  <p class="sec-desc" data-i18n="product.desc">Conoce cómo BluePatitas transforma la gestión de refugios a través de la tecnología IoT. Monitoreo completo del ecosistema del refugio con dispositivos interconectados.</p>
+  <div class="vid-block" data-video-demo>
+    <button type="button" class="play-btn" aria-label="Reproducir vídeo de demostración" data-i18n-aria-label="product.videoAria">
+      <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+    </button>
+    <div class="vid-label" data-i18n="product.videoLabel">Vídeo de Demostración · Gestión en Tiempo Real</div>
+  </div>
+  <div class="zigzag-wrapper">
+    <div class="zz-row">
+      <div class="zz-left">
+        <div class="zz-ico">
+          <svg viewBox="0 0 24 24"><rect x="2" y="7" width="15" height="12" rx="2"/><path d="M17 10l5-3v10l-5-3"/></svg>
+        </div>
+      </div>
+      <div class="zz-right">
+        <div class="zz-text">
+          <h3 data-i18n="product.cameraTitle">Cámaras Inteligentes</h3>
+          <p data-i18n="product.cameraDesc">Vigilancia 24/7 con detección de anomalías y alertas en tiempo real.</p>
+        </div>
+      </div>
+    </div>
+    <div class="zz-row">
+      <div class="zz-left">
+        <div class="zz-text" style="text-align:right">
+          <h3 data-i18n="product.gpsTitle">Collares GPS</h3>
+          <p data-i18n="product.gpsDesc">Rastreo de ubicación precisa y monitorización de actividad física.</p>
+        </div>
+      </div>
+      <div class="zz-right">
+        <div class="zz-ico teal">
+          <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
+        </div>
+      </div>
+    </div>
+    <div class="zz-row">
+      <div class="zz-left">
+        <div class="zz-ico">
+          <svg viewBox="0 0 24 24"><path d="M14 14.76V5a2 2 0 00-4 0v9.76a4 4 0 104 0z"/></svg>
+        </div>
+      </div>
+      <div class="zz-right">
+        <div class="zz-text">
+          <h3 data-i18n="product.climateTitle">Sensores Climáticos</h3>
+          <p data-i18n="product.climateDesc">Control automático de temperatura y humedad en las instalaciones.</p>
+        </div>
+      </div>
+    </div>
+    <div class="zz-row">
+      <div class="zz-left">
+        <div class="zz-text" style="text-align:right">
+          <h3 data-i18n="product.feederTitle">Dispensadores Automáticos</h3>
+          <p data-i18n="product.feederDesc">Suministro de agua y alimento programable y monitorizado remotamente.</p>
+        </div>
+      </div>
+      <div class="zz-right">
+        <div class="zz-ico teal">
+          <svg viewBox="0 0 24 24"><path d="M12 2.69l5.66 5.66a8 8 0 11-11.31 0z"/></svg>
+        </div>
+      </div>
+    </div>
+  </div>
+  </div>
+</section>
+
+<!-- SECCIÓN 4 – BENEFICIOS CLAVE -->
+<section class="benefits-section" id="beneficios">
+  <div class="layout-inner">
+  <h2 class="sec-title" data-i18n="benefits.title">Beneficios Clave</h2>
+  <p class="sec-desc" style="margin-bottom:32px"></p>
+  <div class="ben-grid-new">
+    <div class="ben-card-new">
+      <div class="ben-ico-new ben-ico-blue">
+        <svg viewBox="0 0 24 24" stroke="white" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/>
+        </svg>
+      </div>
+      <h3 data-i18n="benefits.adminTitle">Para Administradores</h3>
+      <p data-i18n="benefits.adminDesc">Reducción de costos operativos, optimización de recursos y visión integral del estado del refugio desde un único panel de control centralizado.</p>
+    </div>
+    <div class="ben-card-new">
+      <div class="ben-ico-new ben-ico-teal">
+        <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+        </svg>
+      </div>
+      <h3 data-i18n="benefits.vetTitle">Para Veterinarios</h3>
+      <p data-i18n="benefits.vetDesc">Acceso a datos históricos de salud, detección temprana de enfermedades a través de patrones de comportamiento y alertas médicas automatizadas.</p>
+    </div>
+  </div>
+  </div>
+</section>
+
+<!-- SECCIÓN 5 – TESTIMONIALES -->
+<section class="testimonials-section">
+  <div class="layout-inner">
+  <h2 class="sec-title" data-i18n="testimonials.title">Lo que dicen nuestros usuarios</h2>
+  <p class="sec-desc" data-i18n="testimonials.desc">Conoce cómo BluePatitas está transformando la gestión de refugios.</p>
+  <div class="testi-grid">
+    <div class="testi">
+      <div class="testi-head">
+        <div class="av av1">E</div>
+        <div>
+          <div class="t-name">Dr. Eva Mudel</div>
+          <div class="t-role" data-i18n="testimonials.role1">Veterinaria Especialista</div>
+        </div>
+      </div>
+      <div class="stars">★★★★★</div>
+      <p class="t-text" data-i18n="testimonials.text1">"La capacidad de monitorear la salud de cada animal en tiempo real ha cambiado las reglas del juego. Detectamos alertas antes de que se vuelvan críticas."</p>
+    </div>
+    <div class="testi">
+      <div class="testi-head">
+        <div class="av av2">C</div>
+        <div>
+          <div class="t-name">Carlos Méndez</div>
+          <div class="t-role" data-i18n="testimonials.role2">Director de Refugio</div>
+        </div>
+      </div>
+      <div class="stars">★★★★★</div>
+      <p class="t-text" data-i18n="testimonials.text2">"BluePatitas nos ha permitido reducir los costos operativos en un 35%. La automatización de los dispensadores es simplemente increíble."</p>
+    </div>
+    <div class="testi">
+      <div class="testi-head">
+        <div class="av av3">S</div>
+        <div>
+          <div class="t-name">Sofía Rivas</div>
+          <div class="t-role" data-i18n="testimonials.role3">Coordinadora de Rescate</div>
+        </div>
+      </div>
+      <div class="stars">★★★★★</div>
+      <p class="t-text" data-i18n="testimonials.text3">"El rastreo GPS nos da una tranquilidad inmensa. Es la herramienta tecnológica que el bienestar animal estaba esperando."</p>
+    </div>
+  </div>
+  </div>
+</section>
+
+<!-- SECCIÓN 6 – SOBRE EL EQUIPO -->
+<section class="team-section">
+  <div class="layout-inner">
+  <h2 class="sec-title" data-i18n="team.title">Sobre el equipo</h2>
+  <p class="sec-desc" data-i18n="team.desc">Somos un equipo apasionado por la tecnología y el bienestar animal.</p>
+  <div class="vid-block-soft" data-video-team>
+    <button type="button" class="play-btn" aria-label="Reproducir vídeo del equipo" data-i18n-aria-label="team.videoAria">
+      <svg viewBox="0 0 24 24" fill="white"><path d="M8 5v14l11-7z"/></svg>
+    </button>
+    <div class="vid-label" data-i18n="team.videoLabel">Conoce a los creadores de BluePatitas</div>
+  </div>
+  </div>
+</section>
+
+<!-- SECCIÓN 7 – PLANES -->
+<section class="plans-section" id="planes">
+  <div class="layout-inner">
+  <h2 class="sec-title" data-i18n="plans.title">Nuestros Planes</h2>
+  <p class="sec-desc" data-i18n="plans.desc">Encuentra el plan perfecto para las necesidades de tu refugio.</p>
+
+  <div class="plans-toolbar">
+    <div class="billing-switch" role="group" aria-label="Periodicidad de facturación" data-i18n-aria-label="billing.aria">
+      <button type="button" class="billing-opt" data-billing="monthly" aria-pressed="true" data-i18n="billing.monthly">Mensual</button>
+      <button type="button" class="billing-opt" data-billing="yearly" aria-pressed="false"><span data-i18n="billing.yearly">Anual</span><span class="billing-save" aria-hidden="true">−15%</span></button>
+    </div>
+    <p class="plans-toolbar-hint" data-i18n="billing.hint">Mensual o Anual actualiza el precio del plan Pro.</p>
+  </div>
+
+  <div class="plans-grid-new" id="plans-grid" role="radiogroup" aria-label="Planes BluePatitas" data-i18n-aria-label="plans.radioAria">
+
+    <div class="plan-new" data-plan="basic" tabindex="0" role="radio" aria-checked="false">
+      <div class="p-name" data-i18n="plans.basicName">Básico</div>
+      <p class="p-sub" data-i18n="plans.basicSub">Gratuito para siempre con funciones esenciales de gestión.</p>
+      <div class="p-price-row">
+        <span class="p-price"><span class="js-basic-main">$0</span></span>
+      </div>
+      <div class="p-mo js-basic-note" data-i18n="plans.basicNoteMonthly">Siempre sin coste</div>
+      <div class="p-divider"></div>
+      <ul class="p-feats-new">
+        <li class="p-feat-new">
+          <span class="feat-check"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3"/></svg></span>
+          <span data-i18n="plans.basicFeat1">Gestión de perfiles básicos</span>
+        </li>
+        <li class="p-feat-new">
+          <span class="feat-check"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3"/></svg></span>
+          <span data-i18n="plans.basicFeat2">Registro de vacunas</span>
+        </li>
+      </ul>
+      <button type="button" class="plan-btn-new plan-btn-outline" data-i18n="plans.basicButton">Comenzar Gratis</button>
+    </div>
+
+    <div class="plan-new featured plan-new--selected" data-plan="pro" tabindex="0" role="radio" aria-checked="true">
+      <div class="plan-recommended-badge" data-i18n="plans.recommended">Recomendado</div>
+      <div class="p-name" data-i18n="plans.proName">Pro</div>
+      <p class="p-sub" data-i18n="plans.proSub">Ideal para refugios medianos con necesidades de monitoreo activo.</p>
+      <div class="p-price-row">
+        <span class="p-price"><span class="js-pro-main">$49</span><span class="p-price-suffix js-pro-suffix">/mes</span></span>
+      </div>
+      <div class="p-mo js-pro-note">Facturación mensual · cancela cuando quieras</div>
+      <div class="p-divider"></div>
+      <ul class="p-feats-new">
+        <li class="p-feat-new">
+          <span class="feat-check"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3"/></svg></span>
+          <span data-i18n="plans.proFeat1">Todo lo del plan Básico</span>
+        </li>
+        <li class="p-feat-new">
+          <span class="feat-check"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3"/></svg></span>
+          <span data-i18n="plans.proFeat2">Collares GPS (hasta 50)</span>
+        </li>
+        <li class="p-feat-new">
+          <span class="feat-check"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3"/></svg></span>
+          <span data-i18n="plans.proFeat3">Sensores climáticos</span>
+        </li>
+        <li class="p-feat-new">
+          <span class="feat-check"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3"/></svg></span>
+          <span data-i18n="plans.proFeat4">Alertas en tiempo real</span>
+        </li>
+      </ul>
+      <button type="button" class="plan-btn-new plan-btn-solid" data-i18n="plans.proButton">Seleccionar Pro</button>
+    </div>
+
+    <div class="plan-new" data-plan="enterprise" tabindex="0" role="radio" aria-checked="false">
+      <div class="p-name" data-i18n="plans.entName">Enterprise</div>
+      <p class="p-sub" data-i18n="plans.entSub">Automatización completa y soporte premium para grandes instalaciones.</p>
+      <div class="p-price-row">
+        <span class="p-price-custom js-ent-main" data-i18n="plans.entPrice">A medida</span>
+      </div>
+      <div class="p-mo js-ent-note" data-i18n="plans.entNote">Cotización según volumen e integraciones</div>
+      <div class="p-divider"></div>
+      <ul class="p-feats-new">
+        <li class="p-feat-new">
+          <span class="feat-check"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3"/></svg></span>
+          <span data-i18n="plans.entFeat1">Dispositivos ilimitados</span>
+        </li>
+        <li class="p-feat-new">
+          <span class="feat-check"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3"/></svg></span>
+          <span data-i18n="plans.entFeat2">Cámaras inteligentes</span>
+        </li>
+        <li class="p-feat-new">
+          <span class="feat-check"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3"/></svg></span>
+          <span data-i18n="plans.entFeat3">Dispensadores automáticos</span>
+        </li>
+        <li class="p-feat-new">
+          <span class="feat-check"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3"/></svg></span>
+          <span data-i18n="plans.entFeat4">Soporte 24/7</span>
+        </li>
+      </ul>
+      <button type="button" class="plan-btn-new plan-btn-outline" data-i18n="plans.entButton">Contactar Ventas</button>
+    </div>
+
+  </div>
+  </div>
+</section>
+
+<!-- SECCIÓN 8 – FAQ -->
+<section class="faq-section-new" id="faq">
+  <div class="layout-inner">
+  <h2 class="sec-title" data-i18n="faq.title">Preguntas Frecuentes</h2>
+  <p class="sec-desc" data-i18n="faq.desc">Resuelve tus dudas sobre nuestra plataforma IoT.</p>
+
+  <div class="faq-list-new">
+    <div class="faq-card is-open">
+      <button type="button" class="faq-q" aria-expanded="true">
+        <span data-i18n="faq.q1">¿Cómo se instalan los dispositivos IoT?</span>
+        <span class="faq-q-icon" aria-hidden="true">+</span>
+      </button>
+      <div class="faq-a">
+        <div>
+          <div class="faq-a-inner" data-i18n="faq.a1">Nuestros técnicos realizan la instalación inicial de sensores, cámaras y configuran la red de área local para asegurar la conectividad de los collares y dispensadores.</div>
+        </div>
+      </div>
+    </div>
+    <div class="faq-card">
+      <button type="button" class="faq-q" aria-expanded="false">
+        <span data-i18n="faq.q2">¿Qué pasa si se corta el internet en el refugio?</span>
+        <span class="faq-q-icon" aria-hidden="true">+</span>
+      </button>
+      <div class="faq-a">
+        <div>
+          <div class="faq-a-inner" data-i18n="faq.a2">El sistema cuenta con almacenamiento local temporal y conectividad celular de respaldo para alertas críticas, garantizando que no se pierdan datos vitales.</div>
+        </div>
+      </div>
+    </div>
+    <div class="faq-card">
+      <button type="button" class="faq-q" aria-expanded="false">
+        <span data-i18n="faq.q3">¿Los collares GPS son seguros para los animales?</span>
+        <span class="faq-q-icon" aria-hidden="true">+</span>
+      </button>
+      <div class="faq-a">
+        <div>
+          <div class="faq-a-inner" data-i18n="faq.a3">Sí, están diseñados ergonómicamente, son ligeros, resistentes al agua e hipoalergénicos, pensados específicamente para el confort y la seguridad de perros y gatos.</div>
+        </div>
+      </div>
+    </div>
+    <div class="faq-card">
+      <button type="button" class="faq-q" aria-expanded="false">
+        <span data-i18n="faq.q4">¿Puedo integrar BluePatitas con mi software de gestión actual?</span>
+        <span class="faq-q-icon" aria-hidden="true">+</span>
+      </button>
+      <div class="faq-a">
+        <div>
+          <div class="faq-a-inner" data-i18n="faq.a4">Ofrecemos una API RESTful para el plan Enterprise que permite la integración con los principales sistemas de gestión veterinaria y de refugios.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  </div>
+</section>
+
+<!-- SECCIÓN 9 – CTA -->
+<section class="cta-new" id="contacto">
+  <div class="layout-inner cta-inner">
+  <div class="cta-card">
+    <h2 data-i18n="cta.title">¿Listo para transformar su refugio?</h2>
+    <p data-i18n="cta.desc">Contáctenos para una demostración personalizada de la plataforma BluePatitas.</p>
+    <form class="cta-form-new" id="cta-form" novalidate>
+      <div class="cta-field-group">
+        <label for="cta-name" data-i18n="cta.nameLabel">Nombre Completo</label>
+        <input id="cta-name" class="cta-input" type="text" placeholder="Ej. Juan Pérez" data-i18n-placeholder="cta.namePlaceholder" required>
+      </div>
+      <div class="cta-field-group">
+        <label for="cta-email" data-i18n="cta.emailLabel">Correo Electrónico</label>
+        <input id="cta-email" class="cta-input" type="email" placeholder="correo@refugio.org" data-i18n-placeholder="cta.emailPlaceholder" required>
+      </div>
+      <div class="cta-field-group">
+        <label for="cta-shelter" data-i18n="cta.shelterLabel">Nombre del Refugio</label>
+        <input id="cta-shelter" class="cta-input" type="text" placeholder="Refugio Esperanza" data-i18n-placeholder="cta.shelterPlaceholder" required>
+      </div>
+      <button type="submit" class="cta-btn-new" data-i18n="cta.button">Solicitar Información</button>
+    </form>
+  </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="layout-inner footer-inner">
+  <div class="f-left">
+    <div class="f-logo">BluePatitas</div>
+    <div class="f-tagline" data-i18n="footer.tagline">Soluciones IoT con Compasión Clínica para Refugios de Animales.</div>
+  </div>
+  <div class="f-right" data-i18n-html="footer.right">© 2026 BluePatitas IoT Solutions.<br>Todos los derechos reservados.</div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
